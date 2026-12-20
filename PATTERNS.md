@@ -13,7 +13,7 @@ This index maps the C++ solutions currently present in this repository to their 
 | LeetCode 167 — Two Sum II | [Open solution](./Arrays/LeetCode/0167-two-sum-ii-input-array-is-sorted.cpp) | Opposite-end pointers on sorted array |
 | LeetCode 125 — Valid Palindrome | [Open solution](./Strings/Leetcode/0125-valid-palindrome-and-ignore-special-character.cpp) | Two pointers, skip non-alphanumeric |
 | LeetCode 344 — Reverse String | [Open solution](./Strings/Leetcode/0344-reverse-a-string.cpp) | Swap from both ends |
-| LeetCode 1019 — Squares of a Sorted Array (actual LC 977) | [Open solution](./Arrays/LeetCode/1019-squares-of-a-sorted-array.cpp) | Opposite-end pointers; filename number/title discrepancy noted |
+| LeetCode 977 — Squares of a Sorted Array (actual LC 977) | [Open solution](./Arrays/LeetCode/0977-squares-of-a-sorted-array.cpp) | Opposite-end pointers; filename number/title discrepancy noted |
 
 ## Binary Search
 
@@ -76,7 +76,7 @@ This index maps the C++ solutions currently present in this repository to their 
 
 | Problem | Solution file | Technique / note |
 |---|---|---|
-| LeetCode 485 — Max Consecutive Ones | [Open solution](./Arrays/LeetCode/0468-max-no.-of-consecutive-1%27s-in-binary-arr.cpp) | Linear counting; filename LC # differs from title |
+| LeetCode 485 — Max Consecutive Ones | [Open solution](./Arrays/LeetCode/0485-max-no.-of-consecutive-1%27s-in-binary-arr.cpp) | Linear counting |
 | GeeksForGeeks — Second Largest Element | [Open solution](./Arrays/GeeksForGeeks/find-2nd-Largest-element-from-%2Bve-array.cpp) | One-pass tracking |
 | LeetCode 26 — Remove Duplicates from Sorted Array | [Open solution](./Arrays/LeetCode/0026-remove-duplicates-from-sorted-array.cpp) | One-pass read/write scan |
 
@@ -100,12 +100,6 @@ This index maps the C++ solutions currently present in this repository to their 
 |---|---|---|
 | LeetCode 3963 — Create Grid with Exactly One Path | [Open solution](./Strings/Leetcode/3963-create-grid-with-exactly-one-path.cpp) | Constructive grid design |
 
-## Notes on filenames / problem IDs
-
-A few filenames in the repository appear to use a problem number that may not match the standard LeetCode problem ID/title. Please verify these before renaming:
-- `1019-squares-of-a-sorted-array.cpp` contains the **Squares of a Sorted Array** solution (standard LeetCode ID is 977).
-- `0468-max-no.-of-consecutive-1's-in-binary-arr.cpp` contains **Max Consecutive Ones** (standard LeetCode ID is 485).
-- `3963-create-grid-with-exactly-one-path.cpp` was grouped as constructive grid construction based on its implementation.
 
 ## How to maintain this index
 
